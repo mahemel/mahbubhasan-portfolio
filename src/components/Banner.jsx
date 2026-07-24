@@ -50,10 +50,10 @@ const Banner = () => {
 
                 <div className="animate__animated animate__fadeInUp stagger-5 flex justify-center gap-3">
                     <Link
-                        href="/works"
+                        href="/#projects"
                         className="btn animate__animated animate__fast-subtle"
                     >
-                        My Works
+                        Projects
                     </Link>
                     <Link
                         href="https://drive.google.com/file/d/1FS1M8wJmYUzTG1XHLazZZnHPtkK2KSP0/view?usp=sharing"
